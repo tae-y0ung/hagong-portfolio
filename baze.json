@@ -1,0 +1,1 @@
+{ "data": { "tables": ["lab_records", "lab_record_types", "lab_sections", "lab_archive_sections", "lab_history", "lab_files", "lab_links", "lab_preferences"] }, "secrets": ["LAB_SUPABASE_URL", "LAB_SUPABASE_ANON_KEY", "LAB_SUPABASE_SERVICE_KEY", "LAB_OWNER_ID", "LAB_PIN_PEPPER"] }
